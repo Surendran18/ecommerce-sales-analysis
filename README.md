@@ -1,0 +1,61 @@
+# E-Commerce SQL Analysis Project
+## About the Project
+
+This project is based on an e-commerce database. I used SQL to explore customer orders, product sales, payments and purchasing patterns. The main goal was to understand the data and find useful business insights from it.
+
+## Tools Used
+
+- MySQL
+- MySQL Workbench
+- SQL
+
+## Analysis
+
+I used SQL to analyze different parts of the e-commerce data, including:
+
+- Customer orders and order frequency
+- Product demand and sales quantity
+- Product revenue
+- Customer spending and contribution to total sales
+- Order values and purchasing patterns
+- Payment methods and payment amounts
+- Customers with high-value purchases
+- Different purchasing patterns among customers
+
+## Approach
+
+I first explored the data using SQL queries to understand what was happening in the dataset. I then looked at the results from different angles and combined related results to identify useful patterns.
+
+The queries were modified when the initial results did not provide enough information to support an insight. This helped me focus not only on writing SQL queries, but also on understanding what the results mean from a business perspective.
+
+## Project Files
+
+- `01_database_setup.sql` - Database and table creation with sample data.
+- `02_analysis_queries.sql` - SQL queries used for the analysis.
+- `insight_and_recommendation.txt` - Findings, understanding and business actions based on the analysis.
+
+## Key Insights
+
+- Product demand is different across products, with some products selling much more than others.
+- High-value orders can contribute significantly to total sales even when the customer makes fewer orders.
+- A small number of customers can contribute a larger share of the total revenue.
+- Order frequency does not always mean higher total spending.
+- Customers can have different purchasing patterns, such as fewer high-value orders or more frequent lower-value orders.
+- Looking at customer spending, order frequency and product demand together gives a better understanding of the business.
+
+## SQL Concepts Used
+
+- SELECT and filtering
+- INNER JOIN
+- GROUP BY and HAVING
+- Aggregate functions
+- Subqueries
+- CTEs
+- EXISTS and NOT EXISTS
+- Window functions
+- RANK and DENSE_RANK
+- Date-based analysis
+
+## Project Status
+
+Completed as a SQL-only e-commerce analysis project with 30 analysis queries, 6 business insights and a final conclusion.
