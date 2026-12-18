@@ -1,4 +1,5 @@
-# E-Commerce SQL Analysis Project
+# E-Commerce Sales Analysis 
+
 ## About the Project
 
 This project is based on an e-commerce database. I used SQL to explore customer orders, product sales, payments and purchasing patterns. The main goal was to understand the data and find useful business insights from it.
@@ -30,9 +31,10 @@ The queries were modified when the initial results did not provide enough inform
 
 ## Project Files
 
-- `01_database_setup.sql` - Database and table creation with sample data.
-- `02_analysis_queries.sql` - SQL queries used for the analysis.
-- `insight_and_recommendation.txt` - Findings, understanding and business actions based on the analysis.
+- `Ecommerce_Database_Setup.sql` - Database and table creation with sample data.
+- `Ecommerce_Sales_Analysis_Queries.sql` - SQL queries used for the analysis.
+- `Ecommerce_Insights_and_Recommendations.txt` - Findings, understanding, and business actions based on the analysis.
+- `README.md` - Project overview, tools, analysis areas, and SQL concepts used.
 
 ## Key Insights
 
